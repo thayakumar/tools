@@ -3,7 +3,7 @@ const tools = [
     name: 'LinkScope', category: 'Link analytics', theme: 'purple',
     description: 'Create trackable links and analyze link engagement.',
     icon: 'M10 13a5 5 0 0 0 7 .1l3-3a5 5 0 0 0-7-7l-2 2 M14 11a5 5 0 0 0-7-.1l-3 3a5 5 0 0 0 7 7l2-2',
-    url: 'https://thayakumar.github.io/linktracker/', enabled: false
+    url: 'https://thayakumar.github.io/linktracker/', enabled: true
   },
   {
     name: 'Extractor', category: 'Documents', theme: 'emerald',
