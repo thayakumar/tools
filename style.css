@@ -4,9 +4,9 @@ header,footer,.top{display:flex;align-items:center;gap:12px}
 header{padding:26px 0;border-bottom:1px solid #d9ded4;font-size:21px;font-weight:720;letter-spacing:-1px}
 header span,footer span{margin-left:auto;font:14px monospace;letter-spacing:0;color:#565c51}
 p,footer,article span{color:#555d55}
-h1,small{font:600 13px monospace;letter-spacing:.08em;text-transform:uppercase}
-h1{margin:38px 0 18px}
-#directory{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+h1,h2,small{font:600 13px monospace;letter-spacing:.08em;text-transform:uppercase}
+h1,h2{margin:38px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .purple{--ink:#6133ae;--soft:#f0eaff}
 .emerald{--ink:#006447;--soft:#def8ec}
 article{display:flex;flex-direction:column;align-items:start;border:1px solid #dadeD7;border-radius:24px;background:white;padding:clamp(24px,3vw,36px);box-shadow:0 6px 15px #18352204}
@@ -21,3 +21,10 @@ a:focus-visible{outline:3px solid #32208b;outline-offset:5px}
 footer{border-top:1px solid #d9ded4;margin-top:64px;padding:26px 0;font-size:14px}
 @media(max-width:720px){header span{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none;transition:none}}
+
+section + section{border-top:1px solid #d9ded4;margin-top:44px}
+.sky{--ink:#185491;--soft:#e3f1ff}
+.amber{--ink:#8a4607;--soft:#fff0d7}
+.rose{--ink:#9b335b;--soft:#fce6ee}
+.indigo{--ink:#414aa1;--soft:#eceeff}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
